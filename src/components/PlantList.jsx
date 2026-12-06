@@ -1,14 +1,11 @@
 import React from "react";
 import PlantCard from "./PlantCard";
 
-function PlantList({plant_prop, onUpdatePlant, onDeletePlant}) {
+function PlantList({ plants }) {
   return (
     <ul className="cards">
-      {plant_prop.map((plant) => (
-         <PlantCard key={plant_prop.id} plant={plant}
-         onUpdatePlant={onUpdatePlant}
-         onDeletePlant={onDeletePlant}
-         />
+      {plants.map((plant) => (
+        <PlantCard key={plant.id} plant={plant} />
       ))}
     </ul>
   );

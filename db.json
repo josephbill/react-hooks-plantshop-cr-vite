@@ -5,6 +5,48 @@
       "name": "Aloe Vera",
       "image": "./images/aloe.jpg",
       "price": "20.99"
+    },
+    {
+      "id": "7f1e",
+      "name": "Beauty Star ",
+      "image": "https://www.gardendesign.com/pictures/images/900x705Max/dream-team-s-portland-garden_6/beauty-star-calathea-calathea-ornata-pinstripe-calathea-proven-winners_17336.jpg",
+      "price": "32"
+    },
+    {
+      "id": "e152",
+      "name": "Pothos",
+      "image": "https://www.gardendesign.com/pictures/images/675x529Max/site_3/beautifall-summer-nights-pothos-pothos-plant-proven-winners_18890.jpg",
+      "price": "13.99"
+    },
+    {
+      "id": "6448",
+      "name": "fiddle leaf fig",
+      "image": "https://www.plantvine.com/product/fiddle-leaf-fig/",
+      "price": "32"
+    },
+    {
+      "id": "b938",
+      "name": "ZZ Plant",
+      "image": "https://www.gardendesign.com/pictures/images/675x529Max/site_3/zamioculcas-zamiifolia-easy-indoor-plant-alamy-stock-photo_12386.jpg",
+      "price": "14.54"
+    },
+    {
+      "id": "01af",
+      "name": "Peace Lily",
+      "image": "https://www.gardendesign.com/pictures/images/675x529Max/site_3/peace-lily-flower-spathiphyllum-flower-white-flower-shutterstock-com_14769.jpg",
+      "price": "45.99"
+    },
+    {
+      "id": "effe",
+      "name": "Chinese Evergreen ",
+      "image": "https://www.gardendesign.com/pictures/images/675x529Max/site_3/igneous-timeless-tides-chinese-evergreen-aglaonema-commutatum-proven-winners_18892.jpg",
+      "price": "76.89"
+    },
+    {
+      "id": "9b71",
+      "name": "Cast Iron Plant",
+      "image": "https://www.gardendesign.com/pictures/images/675x529Max/site_3/aspidistra-elatior-tough-indoor-plant-alamy-stock-photo_12381.jpg",
+      "price": "25.69"
     }
   ]
 }
